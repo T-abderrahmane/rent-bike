@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#005928",
+              "on-surface": "#033621",
+              "on-error-container": "#520c00",
+              "primary-fixed-dim": "#20da6e",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#bed2ff",
+              "tertiary-fixed-dim": "#efc900",
+              "on-secondary-fixed-variant": "#004ea5",
+              "error-dim": "#b92902",
+              "on-primary": "#ceffd2",
+              "on-tertiary-fixed": "#453900",
+              "on-tertiary": "#fff2cd",
+              "on-primary-container": "#004f22",
+              "error-container": "#f95630",
+              "on-secondary-container": "#004594",
+              "primary-dim": "#005d29",
+              "inverse-surface": "#001208",
+              "secondary-fixed-dim": "#a8c4ff",
+              "secondary-container": "#bed2ff",
+              "on-primary-fixed": "#003917",
+              "outline-variant": "#87b89b",
+              "inverse-on-surface": "#78a78b",
+              "surface-bright": "#dcffe7",
+              "tertiary-fixed": "#ffd709",
+              "surface-variant": "#a6ecc3",
+              "secondary": "#0058ba",
+              "error": "#b02500",
+              "surface-tint": "#006a30",
+              "primary-fixed": "#3ae97a",
+              "on-tertiary-fixed-variant": "#665500",
+              "surface-container-low": "#c5fedb",
+              "secondary-dim": "#004da4",
+              "on-tertiary-container": "#5b4b00",
+              "on-error": "#ffefec",
+              "tertiary-dim": "#5e4e00",
+              "surface-container-highest": "#a6ecc3",
+              "primary-container": "#3ae97a",
+              "outline": "#528166",
+              "on-background": "#033621",
+              "surface": "#dcffe7",
+              "on-surface-variant": "#37654c",
+              "background": "#dcffe7",
+              "surface-dim": "#99e4b9",
+              "surface-container": "#b9f6d1",
+              "tertiary-container": "#ffd709",
+              "surface-container-high": "#b0f1ca",
+              "on-secondary-fixed": "#00326f",
+              "inverse-primary": "#3ae97a",
+              "on-secondary": "#f0f2ff",
+              "primary": "#006a30",
+              "tertiary": "#6c5a00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#dcffe7]/80 dark:bg-[#033621]/80 backdrop-blur-xl shadow-[0_12px_40px_rgba(3,54,33,0.05)]">
+<div class="flex items-center px-6 py-4 w-full max-w-none">
+<button class="text-[#033621] dark:text-[#ceffd2] hover:bg-[#a6ecc3]/20 dark:hover:bg-[#006a30]/20 transition-all active:scale-90 duration-200 ease-out p-2 rounded-full inline-flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="ml-4 font-['Plus_Jakarta_Sans'] font-bold text-lg tracking-tight text-[#006a30] dark:text-[#3ae97a]">Identity Verification</h1>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-12 px-8 flex flex-col items-center justify-center max-w-2xl mx-auto w-full">
+<!-- Animated Intro Section -->
+<div class="w-full text-center mb-10">
+<h2 class="text-4xl font-extrabold tracking-tight mb-4 text-on-surface leading-tight">
+                Verify Your Identity
+            </h2>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-md mx-auto">
+                To ensure a safe community, we need a quick photo of your ID or Passport.
+            </p>
+</div>
+<!-- Document Scan Illustration Placeholder -->
+<div class="relative w-full aspect-[4/3] max-w-sm mb-12 group">
+<div class="absolute inset-0 bg-surface-container-high rounded-xl rotate-3 scale-95 opacity-50"></div>
+<div class="absolute inset-0 bg-surface-container-low rounded-xl -rotate-3 scale-95 opacity-50"></div>
+<div class="relative h-full w-full bg-surface-container-lowest rounded-xl shadow-[0_32px_64px_-16px_rgba(0,106,48,0.12)] border border-outline-variant/10 flex flex-col items-center justify-center overflow-hidden">
+<!-- Decorative scanning line effect -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-20 blur-sm"></div>
+<div class="w-48 h-32 bg-surface-container rounded-lg border-2 border-dashed border-outline-variant/30 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary/40 text-6xl" data-icon="badge">badge</span>
+</div>
+<div class="flex space-x-2">
+<span class="w-2 h-2 rounded-full bg-primary/20"></span>
+<span class="w-2 h-2 rounded-full bg-primary/20"></span>
+<span class="w-2 h-2 rounded-full bg-primary/20"></span>
+</div>
+<!-- Overlay "Scanning" indicator -->
+<div class="absolute bottom-6 px-4 py-2 bg-primary/5 rounded-full border border-primary/10">
+<span class="text-primary font-semibold text-xs uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="document_scanner">document_scanner</span>
+                        Ready to scan
+                    </span>
+</div>
+</div>
+</div>
+<!-- Action Cluster -->
+<div class="w-full space-y-4 max-w-sm">
+<!-- Primary Action -->
+<button class="w-full bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold py-5 rounded-full shadow-[0_20px_40px_rgba(0,106,48,0.2)] hover:shadow-[0_25px_50px_rgba(0,106,48,0.3)] active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+                Scan ID Card
+            </button>
+<!-- Secondary Action -->
+<button class="w-full bg-secondary-container text-on-secondary-container font-semibold py-4 rounded-full hover:bg-secondary-fixed transition-colors active:scale-[0.98] flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="upload_file">upload_file</span>
+                Upload from Gallery
+            </button>
+</div>
+<!-- Footer Actions -->
+<div class="mt-12 text-center">
+<button class="text-on-surface-variant font-semibold text-sm hover:text-primary transition-colors underline underline-offset-8 decoration-outline-variant/30">
+                Skip for now
+            </button>
+<p class="mt-8 text-[11px] text-on-surface-variant/60 uppercase tracking-widest font-medium">
+                Secure &amp; Encrypted Verification
+            </p>
+</div>
+</main>
+<!-- Navigation Suppressed for Focused Transactional Intent -->
+<!-- BottomNavBar would normally be here if this were a top-level screen -->
+</body></html>

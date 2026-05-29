@@ -1,0 +1,15 @@
+.dart_tool/
+.idea/
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+**/build/
+**/dist/
+**/.gradle/
+**/node_modules/
+**/flutter-*log
+**/*.log
+**/*.tmp
+**/*.swp
+**/.env

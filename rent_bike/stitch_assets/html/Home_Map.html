@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#a43a3a",
+              "inverse-surface": "#293040",
+              "surface-tint": "#006c49",
+              "outline": "#6c7a71",
+              "primary": "#006c49",
+              "on-background": "#141b2b",
+              "tertiary-fixed": "#ffdad7",
+              "background": "#f9f9ff",
+              "primary-container": "#10b981",
+              "on-primary": "#ffffff",
+              "surface-dim": "#d3daef",
+              "surface-variant": "#dce2f7",
+              "on-secondary-fixed-variant": "#004395",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb3af",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed-variant": "#842225",
+              "on-secondary-fixed": "#001a42",
+              "inverse-on-surface": "#edf0ff",
+              "secondary-fixed-dim": "#adc6ff",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f1f3ff",
+              "tertiary-container": "#fc7c78",
+              "on-surface-variant": "#3c4a42",
+              "surface-container": "#e9edff",
+              "on-primary-fixed": "#002113",
+              "surface-container-high": "#e1e8fd",
+              "on-primary-fixed-variant": "#005236",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "primary-fixed-dim": "#4edea3",
+              "error": "#ba1a1a",
+              "surface-container-highest": "#dce2f7",
+              "primary-fixed": "#6ffbbe",
+              "on-secondary-container": "#fefcff",
+              "on-surface": "#141b2b",
+              "on-tertiary-container": "#711419",
+              "on-secondary": "#ffffff",
+              "secondary": "#0058be",
+              "outline-variant": "#bbcabf",
+              "secondary-fixed": "#d8e2ff",
+              "on-tertiary-fixed": "#410005",
+              "on-primary-container": "#00422b",
+              "surface": "#f9f9ff",
+              "surface-bright": "#f9f9ff",
+              "secondary-container": "#2170e4",
+              "inverse-primary": "#4edea3"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neumorphic-card {
+            background: #ffffff;
+            box-shadow: 20px 20px 60px #d9dbe6, -20px -20px 60px #ffffff;
+        }
+        .neumorphic-inset {
+            background: #f1f3ff;
+            box-shadow: inset 8px 8px 16px #d1d3df, inset -8px -8px 16px #ffffff;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden h-screen w-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border-2 border-primary">
+<img alt="User Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2yhog7zwKgo2ByPoAq_vn00Ukf239kZ4yLR9e5zfMPzxPNy_5IlmgwboVV4IQq5EVSStbM9WdSLtnkACCSjNWbykjbyRZrKDEk8EZw29fFL09idz2gCW4t69DqdAQ-IGuyxvFgGKS9ko_3yB6p2mgy3uxm33IuBy4yYYE1vw-WStl_hUVwfAJmHtgTu4ZkxFmPr0x6GJ2NzpK-sOi-MxPdI5HE_tKWH5L259zVN54aTte9NHmkHJUZ-hHGhhZTHJ74W_xDG6fHuHd"/>
+</div>
+<span class="text-xl font-black text-emerald-700 font-headline tracking-tight">CyclePoints</span>
+</div>
+<div class="bg-primary-container/20 px-4 py-1.5 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-plus-jakarta-sans font-bold tracking-tight text-emerald-600">2,450 pts</span>
+</div>
+</header>
+<!-- Main Content: Interactive Map Canvas -->
+<main class="flex-1 relative w-full h-full">
+<!-- Map Background -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[20%] opacity-80" data-alt="Modern clean stylized city map of Amsterdam with soft pastel colors and simplified street patterns for UI background" data-location="Amsterdam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9z12SCDseF512_I-PU3HDgQrmGRLF2vr2rRf3qhK9FuEr1TGe9dMFQUfGJr2ZHwBYv9TjghhpAfh0auDu8Q4EfwKpLvT65dCxuLdHMKEVPdsOtEyo7-t1IFKiCvs85PZlutN7WxoOa2R5vzSbbGjjLZSMwNB032mkjEBR_DEC6HbS0zuOqHCF5nLim4RA3ucaXYTkdInb-0fQgHJ5DD5lWfYCVze-A3-O6Tffcid5P9PN0jHvddB0AnYcrA32wx6i0x9Fw0NyTN-6"/>
+</div>
+<!-- Map Overlay UI (Pins) -->
+<div class="absolute inset-0 pointer-events-none">
+<!-- Green Pins (Bikes available) -->
+<div class="absolute top-[30%] left-[25%] pointer-events-auto">
+<div class="bg-primary text-white p-2 rounded-full rounded-bl-none shadow-lg animate-bounce flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">pedal_bike</span>
+</div>
+<div class="bg-white/90 backdrop-blur px-2 py-0.5 rounded-md mt-1 text-[10px] font-bold text-center border border-primary/20">8 bikes</div>
+</div>
+<div class="absolute top-[55%] left-[60%] pointer-events-auto">
+<div class="bg-primary text-white p-2 rounded-full rounded-bl-none shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">pedal_bike</span>
+</div>
+<div class="bg-white/90 backdrop-blur px-2 py-0.5 rounded-md mt-1 text-[10px] font-bold text-center border border-primary/20">3 bikes</div>
+</div>
+<div class="absolute top-[40%] right-[15%] pointer-events-auto">
+<div class="bg-primary text-white p-2 rounded-full rounded-bl-none shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">pedal_bike</span>
+</div>
+<div class="bg-white/90 backdrop-blur px-2 py-0.5 rounded-md mt-1 text-[10px] font-bold text-center border border-primary/20">12 bikes</div>
+</div>
+<!-- Gray Pins (Empty) -->
+<div class="absolute top-[20%] right-[30%] pointer-events-auto opacity-70">
+<div class="bg-slate-400 text-white p-2 rounded-full rounded-bl-none shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">location_on</span>
+</div>
+</div>
+<div class="absolute bottom-[40%] left-[15%] pointer-events-auto opacity-70">
+<div class="bg-slate-400 text-white p-2 rounded-full rounded-bl-none shadow-md flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">location_on</span>
+</div>
+</div>
+</div>
+<!-- Floating Interactive Card -->
+<div class="absolute bottom-24 left-0 w-full px-6 z-40">
+<div class="neumorphic-card rounded-xl p-6 flex flex-col gap-6">
+<!-- Points Header -->
+<div class="flex justify-between items-end">
+<div>
+<p class="text-on-surface-variant text-sm font-medium">Current Balance</p>
+<h2 class="text-4xl font-black font-headline text-on-surface tracking-tight mt-1">250 <span class="text-primary text-xl">pts</span></h2>
+</div>
+<div class="neumorphic-inset px-4 py-2 rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-bold text-secondary text-sm">Tier Gold</span>
+</div>
+</div>
+<!-- Stats Grid (Bento style) -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col gap-1 border border-white/50">
+<span class="text-xs text-on-surface-variant font-semibold">Last Ride</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-lg">route</span>
+<span class="text-lg font-bold">2.5km</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col gap-1 border border-white/50">
+<span class="text-xs text-on-surface-variant font-semibold">CO2 Saved</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-lg">eco</span>
+<span class="text-lg font-bold">450g</span>
+</div>
+</div>
+</div>
+<!-- Large Scan Button -->
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-on-primary py-5 rounded-full flex items-center justify-center gap-3 shadow-xl active:scale-[0.98] transition-all group overflow-hidden relative">
+<div class="absolute inset-0 bg-white/10 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 skew-x-12"></div>
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">qr_code_scanner</span>
+<span class="font-headline font-extrabold text-lg tracking-wide uppercase">Scan to Ride</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/80 backdrop-blur-lg rounded-t-[2rem] shadow-[0_-8px_30px_rgb(0,0,0,0.04)] z-50">
+<button class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 rounded-full px-5 py-2 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="font-plus-jakarta-sans text-xs font-semibold">Map</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:bg-emerald-50 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-plus-jakarta-sans text-xs font-semibold">Wallet</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:bg-emerald-50 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined">person</span>
+<span class="font-plus-jakarta-sans text-xs font-semibold">Profile</span>
+</button>
+</nav>
+</body></html>

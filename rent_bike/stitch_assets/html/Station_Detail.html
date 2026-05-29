@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CyclePoints - Station Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#a43a3a",
+              "inverse-surface": "#293040",
+              "surface-tint": "#006c49",
+              "outline": "#6c7a71",
+              "primary": "#006c49",
+              "on-background": "#141b2b",
+              "tertiary-fixed": "#ffdad7",
+              "background": "#f9f9ff",
+              "primary-container": "#10b981",
+              "on-primary": "#ffffff",
+              "surface-dim": "#d3daef",
+              "surface-variant": "#dce2f7",
+              "on-secondary-fixed-variant": "#004395",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb3af",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed-variant": "#842225",
+              "on-secondary-fixed": "#001a42",
+              "inverse-on-surface": "#edf0ff",
+              "secondary-fixed-dim": "#adc6ff",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f1f3ff",
+              "tertiary-container": "#fc7c78",
+              "on-surface-variant": "#3c4a42",
+              "surface-container": "#e9edff",
+              "on-primary-fixed": "#002113",
+              "surface-container-high": "#e1e8fd",
+              "on-primary-fixed-variant": "#005236",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "primary-fixed-dim": "#4edea3",
+              "error": "#ba1a1a",
+              "surface-container-highest": "#dce2f7",
+              "primary-fixed": "#6ffbbe",
+              "on-secondary-container": "#fefcff",
+              "on-surface": "#141b2b",
+              "on-tertiary-container": "#711419",
+              "on-secondary": "#ffffff",
+              "secondary": "#0058be",
+              "outline-variant": "#bbcabf",
+              "secondary-fixed": "#d8e2ff",
+              "on-tertiary-fixed": "#410005",
+              "on-primary-container": "#00422b",
+              "surface": "#f9f9ff",
+              "surface-bright": "#f9f9ff",
+              "secondary-container": "#2170e4",
+              "inverse-primary": "#4edea3"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f9f9ff;
+        color: #141b2b;
+      }
+      h1, h2, h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 dark:bg-slate-900/70 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="close up professional headshot of a smiling young man in a modern office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWSrF6mg7nGYdkAKJjFX5s8rAcKRMe_94exPVumBLu3U7XiAajKFUHhEXTRPk36aA9nhKXdo3f5fPLcGG1XBbJrmdnCRbI2DZim1LTo_jxSbf6tmvIr1OQfuSuxpOblcJueJgCC__MsNfOObfv7ojO7qmU-Hw6TJNivbJdDM9O_Y0dbF3LyYV4O84MjAJb8S21QMPFyOBwxZ1zWiA7_t8MsK_hUvmp0OPPZDWyLj6Kfa4JQGu6B52hfwRqUZQ1vjmSNPH4yxzyO-Vb"/>
+</div>
+<span class="text-xl font-black text-emerald-700 dark:text-emerald-400 font-plus-jakarta-sans tracking-tight">CyclePoints</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-primary-container/10 rounded-full">
+<span class="material-symbols-outlined text-emerald-600 text-sm" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="text-emerald-600 dark:text-emerald-400 font-plus-jakarta-sans font-bold tracking-tight">2,450 pts</span>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Station Header Hero -->
+<section class="mb-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="text-secondary font-semibold text-sm">Downtown Hub</span>
+</div>
+<h1 class="text-4xl md:text-5xl font-extrabold text-on-surface tracking-tighter mb-4">Greenwich Square Station</h1>
+<div class="flex items-center justify-between p-6 bg-primary-container rounded-lg shadow-lg shadow-primary/10">
+<div class="flex flex-col">
+<span class="text-on-primary/80 font-medium text-sm">Current Status</span>
+<span class="text-on-primary text-2xl font-bold">3 Bikes Available</span>
+</div>
+<div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">pedal_bike</span>
+</div>
+</div>
+</section>
+<!-- Dynamic Content: Map Fragment -->
+<div class="w-full h-48 rounded-lg overflow-hidden mb-10 relative">
+<img alt="Map" class="w-full h-full object-cover grayscale opacity-60" data-alt="abstract minimalist map of city streets with soft green and blue highlights and clean architectural lines" data-location="Greenwich Square, London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH_WKRypzYhnzuiv26RTFBo3JuEpbuS_YKkkQ1n1MggNznY7qS4GBxpziaYe6QsAjqvtqdgN_mwaZMy4p6dHV0_QhsOCHZ0-wka87Y6tU7wgPbX8NpgUyRkkWF9bFgSDlSZZG-Qeu7sj2xdH-isy3sryqQHN3te0HntEuml3jXDZ88KRcvd5AcJH7hkA8xqhq96p3McTIFbWv-VhF3sRHcwUhoyTGL1itqHyK7r0o4546KcIXh3noNPoHpfr6o1Zj1TS_F0OZRDaW1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-2 bg-white px-3 py-1.5 rounded-full shadow-sm">
+<span class="material-symbols-outlined text-primary text-sm">directions</span>
+<span class="text-xs font-bold text-on-surface">Get Directions</span>
+</div>
+</div>
+<!-- Bike Inventory List -->
+<div class="space-y-6">
+<div class="flex justify-between items-end mb-2">
+<h2 class="text-xl font-bold text-on-surface">Available Rides</h2>
+<span class="text-sm text-outline font-medium tracking-wide">Last updated: 1m ago</span>
+</div>
+<!-- Bike Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col md:flex-row md:items-center justify-between gap-6 transition-all hover:shadow-[0px_24px_48px_rgba(20,27,43,0.06)] group">
+<div class="flex items-center gap-6">
+<div class="relative">
+<div class="w-20 h-20 bg-surface-container-low rounded-lg flex items-center justify-center overflow-hidden">
+<img alt="Bike 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="side view of a sleek modern electric bicycle with a green frame parked against a minimalist white wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOnL0pDC3lq8MtFJWgle6ZGb4f4M9SC4iyhTIvAJ3kpjpkdFVn5m0jztS8QRQNuZxsh-u-g2t1ivSuh6LqaWpvzDjGBDtNYfwag0fVjz1-O5xSqeZqsUIfP9NfhWROfEBM5aaNLJcaMVb1jMFfzq7BTegIabT25AacPYLqLRs-fB5W2hEOvK8xNP5QScJiP4EQVJjg3LyBxQ5zMLXf_K0-GhQHo_uP5MkXxf-Hd6c6WgbooE0-U3AeVp2UTdqlxEpegjRRnb99nqI0"/>
+</div>
+<div class="absolute -top-2 -right-2 bg-primary text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-widest">Electric</div>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="font-bold text-lg text-on-surface">CP-9024</h3>
+<div class="flex items-center gap-1 text-emerald-600">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">battery_full</span>
+<span class="text-xs font-bold">94%</span>
+</div>
+</div>
+<div class="flex gap-3 text-xs">
+<span class="bg-surface-container p-1 px-2 rounded-md font-semibold text-primary">5 pts/min</span>
+<span class="bg-surface-container p-1 px-2 rounded-md font-semibold text-secondary">100 pts/km</span>
+</div>
+</div>
+</div>
+<button class="bg-primary text-on-primary rounded-full px-8 py-4 font-bold tracking-tight text-sm shadow-none hover:shadow-lg transition-all active:scale-95">
+                    Reserve
+                </button>
+</div>
+<!-- Bike Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col md:flex-row md:items-center justify-between gap-6 transition-all hover:shadow-[0px_24px_48px_rgba(20,27,43,0.06)] group">
+<div class="flex items-center gap-6">
+<div class="relative">
+<div class="w-20 h-20 bg-surface-container-low rounded-lg flex items-center justify-center overflow-hidden">
+<img alt="Bike 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="studio shot of a minimalist black urban bicycle focusing on the handlebars and front frame with soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-z5BbbVK3AEUnnbPAo-m-tQgZ7ksjMW5PXgXnublHa2VWN9iDumQxdCxv6lFrHPDR2AoEVuUFdMD35Ucf1agRUaIxpYc4SGO40OhkDJqerT1kyvfwz1sf1ZWrtCwI_7KZ6iDTYYkvyZ62ALWsQ563GW74YXRbTaca2BX_44P0VbYMDsHT7MBNSZ6OpP_ruoczAPqjlx1unHl739txjuTXcof8GGC9oKu9BIgJVtcTDrbf96Vn_2-nwflFF9HR0cguKoejsaTUi88f"/>
+</div>
+<div class="absolute -top-2 -right-2 bg-outline text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-widest">Classic</div>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="font-bold text-lg text-on-surface">CP-1182</h3>
+<div class="flex items-center gap-1 text-outline">
+<span class="material-symbols-outlined text-sm">eco</span>
+<span class="text-xs font-bold">Eco Drive</span>
+</div>
+</div>
+<div class="flex gap-3 text-xs">
+<span class="bg-surface-container p-1 px-2 rounded-md font-semibold text-primary">3 pts/min</span>
+<span class="bg-surface-container p-1 px-2 rounded-md font-semibold text-secondary">80 pts/km</span>
+</div>
+</div>
+</div>
+<button class="bg-primary text-on-primary rounded-full px-8 py-4 font-bold tracking-tight text-sm shadow-none hover:shadow-lg transition-all active:scale-95">
+                    Reserve
+                </button>
+</div>
+<!-- Bike Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg flex flex-col md:flex-row md:items-center justify-between gap-6 transition-all hover:shadow-[0px_24px_48px_rgba(20,27,43,0.06)] group">
+<div class="flex items-center gap-6">
+<div class="relative">
+<div class="w-20 h-20 bg-surface-container-low rounded-lg flex items-center justify-center overflow-hidden">
+<img alt="Bike 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="vibrant detail of a modern orange cargo bicycle wheel and frame on a grey paved city street during the day" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6TYENocxB0LAhzKtjpD1RbkXPjuUgV2Ix2LVr5ZGH_KBvMy8k_9NPqBxvR66g_40rzsLRb9mZsb2bOuYmp88tkWkd3e5KA3_oIW8vhpD98gLTtVmBoegOtlgE_ltmBG1iRqCClOEfphuUBwrmQ9hYMHrnvkB2BkpU6npwP_2lAOcatExw0R3ctjjLJD5LQp7icUBAbwVzC8e9Qu8xZgMok0vxQYPIMyzeDwHnK-ksoCHq4J6u1UH1ZML8FReaSpa4vI-haPwsj9t2"/>
+</div>
+<div class="absolute -top-2 -right-2 bg-primary text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-widest">Electric</div>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<h3 class="font-bold text-lg text-on-surface">CP-4401</h3>
+<div class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">battery_low</span>
+<span class="text-xs font-bold">42%</span>
+</div>
+</div>
+<div class="flex gap-3 text-xs">
+<span class="bg-surface-container p-1 px-2 rounded-md font-semibold text-primary">5 pts/min</span>
+<span class="bg-surface-container p-1 px-2 rounded-md font-semibold text-secondary">100 pts/km</span>
+</div>
+</div>
+</div>
+<button class="bg-primary text-on-primary rounded-full px-8 py-4 font-bold tracking-tight text-sm shadow-none hover:shadow-lg transition-all active:scale-95">
+                    Reserve
+                </button>
+</div>
+</div>
+<!-- Station Info Section -->
+<div class="mt-12 bg-surface-container-low p-8 rounded-lg">
+<h4 class="font-bold mb-4 text-on-surface">Station Features</h4>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">bolt</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-outline">Charging</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">night_shelter</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-outline">Covered</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">videocam</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-outline">Secure</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">wifi</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-outline">Free WiFi</span>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg rounded-t-[2rem] z-50 shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 rounded-full px-5 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">map</span>
+<span class="font-plus-jakarta-sans text-xs font-semibold">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:bg-emerald-50 dark:hover:bg-emerald-900/20 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-plus-jakarta-sans text-xs font-semibold">Wallet</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-5 py-2 hover:bg-emerald-50 dark:hover:bg-emerald-900/20 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-plus-jakarta-sans text-xs font-semibold">Profile</span>
+</a>
+</nav>
+</body></html>

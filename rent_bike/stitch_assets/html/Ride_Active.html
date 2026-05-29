@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#a43a3a",
+              "inverse-surface": "#293040",
+              "surface-tint": "#006c49",
+              "outline": "#6c7a71",
+              "primary": "#006c49",
+              "on-background": "#141b2b",
+              "tertiary-fixed": "#ffdad7",
+              "background": "#f9f9ff",
+              "primary-container": "#10b981",
+              "on-primary": "#ffffff",
+              "surface-dim": "#d3daef",
+              "surface-variant": "#dce2f7",
+              "on-secondary-fixed-variant": "#004395",
+              "on-tertiary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb3af",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed-variant": "#842225",
+              "on-secondary-fixed": "#001a42",
+              "inverse-on-surface": "#edf0ff",
+              "secondary-fixed-dim": "#adc6ff",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f1f3ff",
+              "tertiary-container": "#fc7c78",
+              "on-surface-variant": "#3c4a42",
+              "surface-container": "#e9edff",
+              "on-primary-fixed": "#002113",
+              "surface-container-high": "#e1e8fd",
+              "on-primary-fixed-variant": "#005236",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "primary-fixed-dim": "#4edea3",
+              "error": "#ba1a1a",
+              "surface-container-highest": "#dce2f7",
+              "primary-fixed": "#6ffbbe",
+              "on-secondary-container": "#fefcff",
+              "on-surface": "#141b2b",
+              "on-tertiary-container": "#711419",
+              "on-secondary": "#ffffff",
+              "secondary": "#0058be",
+              "outline-variant": "#bbcabf",
+              "secondary-fixed": "#d8e2ff",
+              "on-tertiary-fixed": "#410005",
+              "on-primary-container": "#00422b",
+              "surface": "#f9f9ff",
+              "surface-bright": "#f9f9ff",
+              "secondary-container": "#2170e4",
+              "inverse-primary": "#4edea3"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-glass {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .neumorphic-stats {
+            box-shadow: 8px 8px 16px #e0e4f5, -8px -8px 16px #ffffff;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling young cyclist with a helmet on a blurred sunny park background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd7FdDLmIYaOG9x8nattIbHSnksEchdAYKw2dQ_Xjd2w9nFFwNkSqqaSO6QhD-frI11MZ0suc5trW0Lih9FNH3pOUq4OX4UGSsi99NA4IGb7PfudrgQ7qaGxhDNNSVSWCLoO-bpevzW9cF31FuNSkw9FH4npeZXX9jIEOkjHo57kjkK5I6yrHDn5X6-EPysnreN3UE-p0oOuEi0nEpGKoFwTrSOowARPSg5iFqCcaxA_eL9UvqnLsQfNMlixeNPlathpTHrnACYeGL"/>
+</div>
+<span class="text-xl font-black text-emerald-700 font-headline tracking-tight">CyclePoints</span>
+</div>
+<div class="flex items-center gap-2 px-4 py-2 bg-primary-container/20 rounded-full">
+<span class="material-symbols-outlined text-emerald-600" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-headline font-bold text-emerald-600">2,450 pts</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 min-h-screen flex flex-col gap-6">
+<!-- Mini Map Section -->
+<section class="w-full h-48 rounded-lg overflow-hidden relative shadow-sm surface-container-low">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[0.2]" data-alt="Modern clean city map interface with a bright green cycling route highlighted through urban streets and parks" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO_jZW3VENHd81xdq7EP0g8R8eXCOEaBpg6lSjHZwe3TcVxttoKg0qDf80IYPU7FuRAxpRxxW8H40Ad1xWdD2eG4LiGZRqtnG4ZMXa4Y1c7bOp0qOdu0olxe_TEMwdeUlZU_1rOgtjKbk4D3AJutcAZV0Uy45_E8mrN36hFubZmbw1WCegyP2tXVM_8_cyyIxqy3vi8p2A_fZ0QfrlFj9e6qIOHU5UtWBoXozpczrJIjVg3Ll-X_sRNzMmUTv7xwpnccmDfZxz1zKb"/>
+</div>
+<div class="absolute top-4 left-4 bg-glass bg-white/80 px-3 py-1.5 rounded-full flex items-center gap-2 shadow-sm">
+<div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+<span class="text-xs font-semibold text-on-surface">Live Tracking</span>
+</div>
+<!-- Map Overlay Gradient -->
+<div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-surface/40 to-transparent"></div>
+</section>
+<!-- Main Stats: Tactile Vitality -->
+<section class="flex flex-col gap-8 flex-grow justify-center items-center py-4">
+<div class="text-center space-y-2">
+<p class="text-on-surface-variant font-medium tracking-widest text-xs uppercase">Duration</p>
+<h1 class="text-6xl md:text-8xl font-headline font-extrabold tracking-tighter text-on-surface">
+                    00:15:23
+                </h1>
+</div>
+<!-- Asymmetric Bento-style Grid for Stats -->
+<div class="grid grid-cols-2 gap-4 w-full">
+<!-- Distance Card -->
+<div class="bg-surface-container-lowest neumorphic-stats rounded-lg p-6 flex flex-col items-center justify-center transition-transform active:scale-95">
+<span class="material-symbols-outlined text-primary mb-2" style="font-variation-settings: 'FILL' 1;">route</span>
+<p class="text-4xl font-headline font-extrabold text-on-surface">3.4</p>
+<p class="text-sm font-semibold text-on-surface-variant">Kilometers</p>
+</div>
+<!-- Points Card -->
+<div class="bg-surface-container-lowest neumorphic-stats rounded-lg p-6 flex flex-col items-center justify-center transition-transform active:scale-95">
+<span class="material-symbols-outlined text-secondary mb-2" style="font-variation-settings: 'FILL' 1;">toll</span>
+<p class="text-4xl font-headline font-extrabold text-secondary">75</p>
+<p class="text-sm font-semibold text-on-surface-variant">Est. Points</p>
+</div>
+</div>
+<!-- Speed Tracker (Custom Component) -->
+<div class="w-full bg-surface-container-low p-6 rounded-lg">
+<div class="flex justify-between items-end mb-4">
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-wider mb-1">Current Speed</p>
+<p class="text-3xl font-headline font-bold text-on-surface">18.2 <span class="text-lg font-normal text-on-surface-variant">km/h</span></p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-primary-container text-4xl">speed</span>
+</div>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full" style="width: 65%;"></div>
+</div>
+</div>
+</section>
+<!-- Focused Journey: Bottom Action Bar (Suppressing Global Nav) -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-glass bg-surface/80 rounded-t-lg z-50">
+<div class="max-w-md mx-auto flex gap-4">
+<!-- Pause Button -->
+<button class="flex-1 py-5 px-6 rounded-full bg-surface-container-highest text-on-surface font-headline font-bold flex items-center justify-center gap-2 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined">pause_circle</span>
+                    Pause
+                </button>
+<!-- End Ride Button -->
+<button class="flex-[1.5] py-5 px-6 rounded-full bg-gradient-to-br from-tertiary to-tertiary-container text-on-tertiary font-headline font-bold flex items-center justify-center gap-2 shadow-lg shadow-tertiary/20 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">stop_circle</span>
+                    End Ride
+                </button>
+</div>
+<!-- Safe Area Spacer -->
+<div class="h-2"></div>
+</div>
+</main>
+<!-- Decoration: Subtle Radial Glow -->
+<div class="fixed top-[-10%] right-[-10%] w-[60%] h-[40%] bg-emerald-100/30 blur-[120px] rounded-full pointer-events-none -z-10"></div>
+<div class="fixed bottom-[-5%] left-[-10%] w-[50%] h-[30%] bg-blue-100/30 blur-[100px] rounded-full pointer-events-none -z-10"></div>
+</body></html>

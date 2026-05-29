@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CyclePoints - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#78a78b",
+              "surface-variant": "#a6ecc3",
+              "tertiary-container": "#ffd709",
+              "on-tertiary": "#fff2cd",
+              "on-tertiary-fixed-variant": "#665500",
+              "secondary-container": "#bed2ff",
+              "on-primary-fixed-variant": "#005928",
+              "on-surface-variant": "#37654c",
+              "error-dim": "#b92902",
+              "surface-container-high": "#b0f1ca",
+              "on-error-container": "#520c00",
+              "on-error": "#ffefec",
+              "secondary-fixed": "#bed2ff",
+              "on-primary-fixed": "#003917",
+              "primary": "#006a30",
+              "tertiary-dim": "#5e4e00",
+              "on-primary": "#ceffd2",
+              "on-background": "#033621",
+              "surface-container-low": "#c5fedb",
+              "on-primary-container": "#004f22",
+              "outline-variant": "#87b89b",
+              "tertiary-fixed-dim": "#efc900",
+              "outline": "#528166",
+              "error": "#b02500",
+              "inverse-surface": "#001208",
+              "surface-container": "#b9f6d1",
+              "primary-fixed": "#3ae97a",
+              "surface-tint": "#006a30",
+              "primary-dim": "#005d29",
+              "background": "#dcffe7",
+              "on-secondary-fixed-variant": "#004ea5",
+              "surface-container-highest": "#a6ecc3",
+              "tertiary-fixed": "#ffd709",
+              "on-secondary-container": "#004594",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#a8c4ff",
+              "secondary-dim": "#004da4",
+              "inverse-primary": "#3ae97a",
+              "on-secondary": "#f0f2ff",
+              "on-surface": "#033621",
+              "primary-fixed-dim": "#20da6e",
+              "on-tertiary-fixed": "#453900",
+              "surface-dim": "#99e4b9",
+              "on-secondary-fixed": "#00326f",
+              "error-container": "#f95630",
+              "primary-container": "#3ae97a",
+              "surface-bright": "#dcffe7",
+              "on-tertiary-container": "#5b4b00",
+              "tertiary": "#6c5a00",
+              "surface": "#dcffe7",
+              "secondary": "#0058ba",
+              "custom-orange": "#F59E0B"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-bg {
+            background: radial-gradient(circle at 0% 0%, #dcffe7 0%, #ffffff 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen flex flex-col">
+<!-- Login Container -->
+<main class="flex-grow flex items-center justify-center px-6 py-12 kinetic-bg">
+<div class="w-full max-max-w-md bg-surface-container-lowest rounded-xl p-8 md:p-12 shadow-[0_20px_50px_rgba(3,54,33,0.06)] border border-surface-container">
+<!-- Branding Section -->
+<div class="flex flex-col items-center mb-10">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-6 shadow-sm">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="pedal_bike">pedal_bike</span>
+</div>
+<h1 class="text-3xl font-extrabold tracking-tight text-on-surface mb-2">Welcome back</h1>
+<p class="text-on-surface-variant/70 font-medium">Ready for your next journey?</p>
+</div>
+<!-- Login Form -->
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="block text-sm font-bold text-on-surface-variant px-1" for="email">Email Address</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline group-focus-within:text-primary transition-colors" data-icon="mail">mail</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-lg focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline transition-all" id="email" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center px-1">
+<label class="block text-sm font-bold text-on-surface-variant" for="password">Password</label>
+<a class="text-xs font-bold text-secondary hover:text-primary transition-colors" href="#">Forgot Password?</a>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline group-focus-within:text-primary transition-colors" data-icon="lock">lock</span>
+</div>
+<input class="block w-full pl-12 pr-4 py-4 bg-surface-container-highest border-none rounded-lg focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline transition-all" id="password" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<!-- Primary Login Button -->
+<button class="w-full bg-custom-orange hover:opacity-90 text-white font-extrabold py-4 rounded-full shadow-lg shadow-custom-orange/20 transform active:scale-[0.98] transition-all text-lg mt-4" type="submit">
+                    Log In
+                </button>
+</form>
+<!-- Social Logins -->
+<div class="mt-10">
+<div class="relative mb-8">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/30"></div>
+</div>
+<div class="relative flex justify-center text-xs uppercase tracking-widest font-bold">
+<span class="bg-surface-container-lowest px-4 text-outline">Or continue with</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-3 py-3 px-4 rounded-full bg-surface-container-low border border-outline-variant/20 hover:bg-surface-container-high transition-colors group">
+<img alt="Google Logo" class="w-5 h-5" data-alt="Official Google G logo with multi-colored segments on a transparent background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuxqp76lot21EBP8Bi-lkN8w42bUwRED2n9ygP9ffIirFcYzlxMWG0XEshLjOzlZigTfi3FSfulMucY8ukPJbcZzv5fzicmZzg02utSqwoToaPf_0MPcGNeqOHPXbiup_ySlq3J5NZi9i_tPdRtExyfyZ8lIaSA8sgXnA1MQQzSKJ80RN7Sx-kRDqMMOLgP2fMSfyEMLHslNEtJlpoTnZQGlpV-9AnqKe8ICA3SIFrJgBtBRZQyqFUZXZqlHpFcjhED8Stlqgj_C_v"/>
+<span class="text-sm font-bold text-on-surface">Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 py-3 px-4 rounded-full bg-surface-container-low border border-outline-variant/20 hover:bg-surface-container-high transition-colors group">
+<svg class="w-5 h-5 text-[#1877F2]" fill="currentColor" viewbox="0 0 24 24">
+<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+</svg>
+<span class="text-sm font-bold text-on-surface">Facebook</span>
+</button>
+</div>
+</div>
+<!-- Footer Link -->
+<div class="mt-10 text-center">
+<p class="text-sm font-medium text-on-surface-variant">
+                    Don't have an account? 
+                    <a class="text-primary font-bold hover:underline underline-offset-4 ml-1" href="#">Create an account</a>
+</p>
+</div>
+</div>
+</main>
+<!-- Decorative Element -->
+<div class="fixed top-0 right-0 -z-10 w-1/3 h-1/3 bg-gradient-to-br from-primary-fixed/20 to-transparent blur-3xl opacity-50 pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-1/2 h-1/2 bg-gradient-to-tr from-secondary-container/20 to-transparent blur-3xl opacity-50 pointer-events-none"></div>
+</body></html>
